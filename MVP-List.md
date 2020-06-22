@@ -13,9 +13,9 @@ Bulletin is a Facebook clone that allows users to create posts that can be viewe
   + Users have public profiles displaying some personal information, friends, and their bulletin board
   + Bulletin board displays posts made on the user's profile
 
-### 4. Posts/Comments/Likes (06/28/2020, 2 days)
+### 4. Posts/Comments (06/28/2020, 2 days)
   + Users can view posts
-  + Logged in users can create posts, comment on posts, and like posts and comments
+  + Logged in users can create posts, comment on posts
   + Logged in users can edit their own posts and comments
   + Friends can create posts on each other's bulletin boards
 
