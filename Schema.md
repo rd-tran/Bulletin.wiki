@@ -6,7 +6,7 @@
 | `id`                     | integer   | not null, primary key         |
 | `fname`                  | string    | not null                      |
 | `lname`                  | string    | not null                      |
-| `username`               | string    | unique (model constraint only)|
+| `username`               | string    | not null, indexed, unique     |
 | `email`                  | string    | not null, indexed, unique     |
 | `birthday`               | date      | not null                      |
 | `gender`                 | string    | not nul                       |
