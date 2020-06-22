@@ -12,6 +12,9 @@
 | gender          | string    | not nul                       |
 | password_digest | string    | not null                      |
 | session_token   | string    | not null, indexed, unique     |
+| bio             | string    |                               |
+| bio             | string    |                               |
+| bio             | string    |                               |
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  | not null                      |
 
