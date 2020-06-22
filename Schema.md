@@ -1,19 +1,19 @@
 # Postgres Database Schema
 
 ## `users`
-| column name     | data type | details                   |
-|:----------------|:---------:|:--------------------------|
-| id              | integer   | not null, primary key     |
-| fname           | string    | not null                  |
-| lname           | string    | not null                  |
-| username        | string    | not null, unique          |
-| email           | string    | not null, indexed, unique |
-| birthday        | date      | not null                  |
-| gender          | string    | not nul                   |
-| password_digest | string    | not null, indexed, unique |
-| session_token   | string    | not null                  |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| column name     | data type | details                       |
+|:----------------|:---------:|:------------------------------|
+| id              | integer   | not null, primary key         |
+| fname           | string    | not null                      |
+| lname           | string    | not null                      |
+| username        | string    | unique (model constraint only)|
+| email           | string    | not null, indexed, unique     |
+| birthday        | date      | not null                      |
+| gender          | string    | not nul                       |
+| password_digest | string    | not null                      |
+| session_token   | string    | not null, indexed, unique     |
+| created_at      | datetime  | not null                      |
+| updated_at      | datetime  | not null                      |
 
 + index on `username, unique: true`
 + index on `email, unique: true`
