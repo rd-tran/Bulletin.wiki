@@ -72,13 +72,13 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `user_id`            | integer   | not null, indexed, foreign key |
-| `friend_id`          | integer   | not null, foreign key          |
+| `friender_id`        | integer   | not null, indexed, foreign key |
+| `friended_id`        | integer   | not null, foreign key          |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `user_id` and `friend_id` reference `users` table
-+ index on `[:user_id, :friend_id], unique: true`
++ `friender_id` and `friended_id` reference `users` table
++ index on `[:friender_id, :friended_id], unique: true`
 
 
 ## `likes`
