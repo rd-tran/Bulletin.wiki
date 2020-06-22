@@ -10,12 +10,14 @@ Bulletin is a Facebook clone that allows users to create posts that can be viewe
   + Users can't use certain features without logging in (creating, or liking posts and comments)
 
 ### 3. Profiles (06/26/2020, 2 days)
-  + Users have public profiles displaying their posts, their friends, and information about themselves
+  + Users have public profiles displaying some personal information, friends, and their bulletin board
+  + Bulletin board displays posts made on the user's profile
 
 ### 4. Posts/Comments/Likes (06/28/2020, 2 days)
   + Users can view posts
   + Logged in users can create posts, comment on posts, and like posts and comments
   + Logged in users can edit their own posts and comments
+  + Friends can create posts on each other's bulletin boards
 
 ### 5. Friending (06/29/2020, 1 day)
   + Users can be friends
@@ -30,8 +32,12 @@ Bulletin is a Facebook clone that allows users to create posts that can be viewe
 ## Planned
 
 ### 8. Notifications (TBA)
-  + 
+  + Users will receive notifications when someone
+    + Posts on their bulletin board 
+    + Comments on their posts
+    + Likes their posts / comments
 
 ### 9. Messaging (TBA)
   + Live chat between two users
   + Live chat between multiple users
+  + Visual indicator to notify users that they have received a new message (separate from the global notifications)
