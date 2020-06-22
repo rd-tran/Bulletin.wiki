@@ -33,13 +33,17 @@ Bulletin is a Facebook clone that allows users to create posts that can be viewe
 
 ## Potential Additions
 
-### 8. Notifications (TBA)
+### 8. Likes (TBA)
+  + Logged in users can like posts and comments
+  + Logged in users can unlike posts and comments
+
+### 9. Notifications (TBA)
   + Users will receive notifications when someone
     + Posts on their bulletin board 
     + Comments on their posts
     + Likes their posts / comments
 
-### 9. Messaging (TBA)
+### 10. Messaging (TBA)
   + Live chat between two users
   + Live chat between multiple users
   + Visual indicator to notify users that they have received a new message (separate from the global notifications)
