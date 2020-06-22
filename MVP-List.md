@@ -2,7 +2,7 @@
 
 Bulletin is a Facebook clone that allows users to create posts that can be viewed, commented, and liked by others.
 
-### 1. Hosting on Heroku (06/23/2020)
+### 1. Hosting on Heroku (06/23/2020, 0.5 days)
 
 ### 2. New account creation, login, and guest/demo login (06/24/2020, 2 days)
   * Users can sign up, log in, log out
