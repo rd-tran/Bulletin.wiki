@@ -1,5 +1,9 @@
 Welcome to the Bulletin wiki!
 
+Bulletin is a Facebook clone that allows users to create posts that can be viewed, commented, and liked by others.
+
+[Live link]()
+
 # Bulletin Design Documents
 
 + [MVP List](MVP-List)
