@@ -29,7 +29,9 @@ Bulletin is a Facebook clone that allows users to create posts that can be viewe
 
 ### 7. Production README (07/02/2020, 0.5 days)
 
-## Planned
+
+
+## Potential Additions
 
 ### 8. Notifications (TBA)
   + Users will receive notifications when someone
