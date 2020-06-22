@@ -36,7 +36,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` and `user_id` reference `users`
++ `author_id` and `user_id` reference `users` table
 + index on `author_id`
 + index on `user_id`
 
@@ -51,8 +51,8 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `user_id` references `users`
-+ `post_id` references `posts`
++ `user_id` references `users` table
++ `post_id` references `posts` table
 + index on `user_id`
 + index on `post_id`
 
@@ -62,12 +62,24 @@
 | `id`                 | integer   | not null, primary key          |
 | `requester_id`       | integer   | not null, indexed, foreign key |
 | `requestee_id`       | integer   | not null, indexed, foreign key |
-| `status`             | boolean   | not null, default: false       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `requester_id` and `requestee_id` reference `users`
++ `requester_id` and `requestee_id` reference `users` table
 + index on `[:requester_id, :requestee_id], unique: true`
+
+## `friends`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `friend_id`          | integer   | not null, foreign key          |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `user_id` and `friend_id` reference `users` table
++ index on `[:user_id, :friend_id], unique: true`
+
 
 ## `likes`
 | column name       | data type | details                        |
@@ -81,6 +93,6 @@
 
 + polymorphic table
 + `user_id` references `users`
-+ `likeable_id` references `posts` id or `comments` id
++ `likeable_id` references `posts` table or `comments` table
 + `likeable_type` references `Post` model or `Comment` model
 + index on `[:likeable_id, :user_id], unique: true`
