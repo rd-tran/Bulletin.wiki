@@ -1,26 +1,26 @@
 # Postgres Database Schema
 
 ## `users`
-| column name            | data type | details                       |
-|:-----------------------|:---------:|:------------------------------|
-| id                     | integer   | not null, primary key         |
-| fname                  | string    | not null                      |
-| lname                  | string    | not null                      |
-| username               | string    | unique (model constraint only)|
-| email                  | string    | not null, indexed, unique     |
-| birthday               | date      | not null                      |
-| gender                 | string    | not nul                       |
-| password_digest        | string    | not null                      |
-| session_token          | string    | not null, indexed, unique     |
-| bio                    | string    |                               |
-| workplace              | string    |                               |
-| education              | string    |                               |
-| hometown               | string    |                               |
-| relationship_status_id | string    |                               |
-| name_pronunciation     | string    |                               |
-| website                | string    |                               |
-| created_at             | datetime  | not null                      |
-| updated_at             | datetime  | not null                      |
+| column name              | data type | details                       |
+|:-------------------------|:---------:|:------------------------------|
+| `id`                     | integer   | not null, primary key         |
+| `fname`                  | string    | not null                      |
+| `lname`                  | string    | not null                      |
+| `username`               | string    | unique (model constraint only)|
+| `email`                  | string    | not null, indexed, unique     |
+| `birthday`               | date      | not null                      |
+| `gender`                 | string    | not nul                       |
+| `password_digest`        | string    | not null                      |
+| `session_token`          | string    | not null, indexed, unique     |
+| `bio`                    | string    |                               |
+| `workplace`              | string    |                               |
+| `education`              | string    |                               |
+| `hometown`               | string    |                               |
+| `relationship_status_id` | string    |                               |
+| `name_pronunciation`     | string    |                               |
+| `website`                | string    |                               |
+| `created_at`             | datetime  | not null                      |
+| `updated_at`             | datetime  | not null                      |
 
 + index on `username, unique: true`
 + index on `email, unique: true`
@@ -79,6 +79,8 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
++ polymorphic table
 + `user_id` references `users`
-+ `likeable_id` references `posts` or `comments`
++ `likeable_id` references `posts` id or `comments` id
++ `likeable_type` references `Post` model or `Comment` model
 + index on `[:likeable_id, :user_id], unique: true`
