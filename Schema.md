@@ -68,7 +68,7 @@
 + `requester_id` and `requestee_id` reference `users` table
 + index on `[:requester_id, :requestee_id], unique: true`
 
-## `friends`
+## `friendships`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
