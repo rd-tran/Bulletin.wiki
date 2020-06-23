@@ -9,7 +9,7 @@
 | `username`               | string    | not null, indexed, unique     |
 | `email`                  | string    | not null, indexed, unique     |
 | `birthday`               | date      | not null                      |
-| `gender`                 | string    | not nul                       |
+| `gender`                 | string    | not null                      |
 | `password_digest`        | string    | not null                      |
 | `session_token`          | string    | not null, indexed, unique     |
 | `bio`                    | string    |                               |
