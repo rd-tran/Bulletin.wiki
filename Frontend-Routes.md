@@ -21,25 +21,36 @@ The following routes, defined in `App`, will render components after the `NavBar
   + `SidebarContainer`
     + `Sidebar`
   + `NewsFeedContainer`
-    + `CreatePostFormContainer`
-      + `PostForm`
-    + `PostIndexContainer`
-      + `PostIndex`
-        + `PostIndexItem`
-          + `EditPostFormContainer`
+    + `Board`
+        + `CreatePostFormContainer`
             + `PostForm`
-          + `CommentIndexContainer`
-            + `CommentIndex`
-            + `CommentIndexItem`
+        + `PostIndexContainer`
+          + `PostIndex`
+            + `PostIndexItem`
+              + `EditPostFormContainer`
+                + `PostForm`
+              + `CommentIndexContainer`
+                + `CommentIndex`
+                  + `CommentIndexItem
+                    + `EditCommentForm`
 + `/signup` (Auth Route)
   + `SignupContainer`
     + `SignupForm`
 + `/users/:username`
-  + `ProfileContainer`
+ + ProfileContainer
     + `FriendsContainer`
-    + `PostFormContainer`
-      + `PostForm`
-    + `PostIndexContainer`
-      + `PostIndexItem`
+    + `BoardContainer`
+      + `Board`
+        + `CreatePostFormContainer`
+            + `PostForm`
+        + `PostIndexContainer`
+          + `PostIndex`
+            + `PostIndexItem`
+              + `EditPostFormContainer`
+                + `PostForm`
+              + `CommentIndexContainer`
+                + `CommentIndex`
+                  + `CommentIndexItem
+                    + `EditCommentForm`
 + `/posts/:postId`
   + `PostShowComponent`
