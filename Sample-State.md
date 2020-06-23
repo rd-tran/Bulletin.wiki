@@ -7,7 +7,7 @@
         fname: 'Ryan',
         lname: 'Tran',
         username: 'ryan.tran',
-        email: 'r_tran@gmail.com',
+        email: 'r.tran@gmail.com',
         birthday: 09/12/1994,
         gender: 'Male',
         bio: 'Hey guys, I created Bulletin! AMA on my bulletin board!',
