@@ -67,7 +67,11 @@
       1: {
         frienderId: 1,
         friendedId: 2
-      }
+      },
+      2: {
+        frienderId: 2,
+        friendedId: 1
+      },
     }
   },
   modal: { inclusion: { in: [true, false] },
