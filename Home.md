@@ -1,4 +1,4 @@
-## Welcome to the Bulletin wiki!
+# Welcome to the Bulletin wiki!
 
 Bulletin is a Facebook clone where each user has their own personal bulletin board on their profile, and can add other users as friends.
 On each bulletin board, the user and their friends can make posts, and comment on posts.
