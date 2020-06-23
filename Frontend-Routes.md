@@ -30,7 +30,7 @@ The following routes, defined in `App`, will render components after the `NavBar
             + `PostForm`
           + `CommentIndexContainer`
             + `CommentIndex`
-            + `CommentIndexItem
+            + `CommentIndexItem`
 + `/signup` (Auth Route)
   + `SignupContainer`
     + `SignupForm`
