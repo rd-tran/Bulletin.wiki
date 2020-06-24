@@ -8,9 +8,7 @@
 
 ### `users`
 + `GET /api/users` - returns limited data
-  + Refer to users 2 and 3 from the [state](Sample-State)
 + `GET /api/users/:id` - returns the corresponding user's information
-  + Refer to user 1 from the [state](Sample-State)
 + `POST /api/users` - sign up
 + `PATCH /api/users/:id` - edit user information
 
