@@ -95,4 +95,5 @@
 + `user_id` references `users`
 + `likeable_id` references `posts` table or `comments` table
 + `likeable_type` references `Post` model or `Comment` model
-+ index on `[:likeable_id, :user_id], unique: true`
++ index on `[:user_id, :likeable_id, :likeable_type], unique: true`
++ index on `[:likeable_id]
