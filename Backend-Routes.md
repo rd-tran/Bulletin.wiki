@@ -31,7 +31,5 @@
 + `DELETE /api/posts/:id/comments` - deletes a comment on the corresponding post
 
 ### `likes`
-+ `POST /api/posts/:post_id/likes` - like a post
-+ `DELETE /api/posts/:post_id/likes` - unlike a post
-+ `POST /api/comments/:comment_id/likes` - like a comment
-+ `DELETE /api/comment/:comment_id/likes` - unlike a comment
++ `POST /api/likes` - like a post/comment
++ `DELETE /api/likes` - unlike a post/comment
