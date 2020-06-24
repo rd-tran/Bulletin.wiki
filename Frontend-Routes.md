@@ -13,7 +13,6 @@ The following will be rendered in the `NavBarContainer`.
     + `LoginForm`
   + Rendered if there IS a currentUser signed in
     + `LogoComponent`
-    + 
 
 The following routes, defined in `App`, will render components after the `NavBarContainer`.
 
