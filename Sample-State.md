@@ -2,7 +2,7 @@
 {
   entities: {
     users: {
-      username: {
+      ryan.tran: {
         id: 1,
         fname: 'Ryan',
         lname: 'Tran',
@@ -18,13 +18,13 @@
         name_pronunciation: '',
         website: 'https://github.com/rd-tran',
       },
-      2: {
+      mochi.boy: {
         id: 2,
         fname: 'Mochi',
         lname: 'Boy',
         username: 'mochi.boy',
       },
-      3: {
+      mark.zuckerberg: {
         id: 4,
         fname: 'Mark',
         lname: 'Zuckerberg',
