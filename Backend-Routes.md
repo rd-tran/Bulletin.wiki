@@ -26,9 +26,9 @@
 + `DELETE /api/posts/:id` - remove a post
 
 ### `comments`
-+ `POST /api/posts/:id/comments` - creates a comment on the corresponding post
-+ `PATCH /api/posts/:id/comments` - updates a comment on the corresponding post
-+ `DELETE /api/posts/:id/comments` - deletes a comment on the corresponding post
++ `POST /api/comments` - creates a comment on the corresponding post
++ `PATCH /api/comments` - updates a comment on the corresponding post
++ `DELETE /api/comments/:id` - deletes a comment on the corresponding post
 
 ### `likes`
 + `POST /api/likes` - like a post/comment
