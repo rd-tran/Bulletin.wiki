@@ -6,7 +6,7 @@ On each bulletin board, the user and their friends can make posts, and comment o
 
 When a user is logged in, they'll have a private newsfeed that displays posts made by themselves, as well as the ones made by their friends in chronological order.
 
-[Live link]()
+[Live link](https://my-bulletin.herokuapp.com/#/)
 
 # Bulletin Design Documents
 
