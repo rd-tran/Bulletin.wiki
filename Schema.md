@@ -36,7 +36,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` and `user_id` reference `users` table
++ `author_id` and `board_id` reference `users` table
 + index on `author_id`
 + index on `board_id`
 
