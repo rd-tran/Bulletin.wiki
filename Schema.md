@@ -31,14 +31,14 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `author_id`          | integer   | not null, indexed, foreign key |
-| `user_id`            | integer   | not null, indexed, foreign key |
+| `board_id`            | integer   | not null, indexed, foreign key |
 | `body`               | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` and `user_id` reference `users` table
 + index on `author_id`
-+ index on `user_id`
++ index on `board_id`
 
 ## `comments`
 | column name          | data type | details                        |
