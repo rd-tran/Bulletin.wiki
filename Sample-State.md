@@ -74,7 +74,7 @@
       },
     }
   },
-  modal: { inclusion: { in: [true, false] },
+  modal: { inclusion: { in: [create, edit] },
   errors: {
     session: [
       "The email you've entered doesn't match any account.",
@@ -82,7 +82,7 @@
     ]
   },
   session: {
-    currentUserId: 18
+    id: 1, fname: 'Ryan', lname: 'Tran', username: 'ryan.tran'
   }
 }
 ```
