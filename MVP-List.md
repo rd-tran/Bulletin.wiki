@@ -18,7 +18,7 @@ Bulletin is a Facebook clone that allows users to create posts that can be viewe
 ### 4. News Feed (07/02/2020, 2 days)
   + Users have a private news feed displaying posts made by themselves as well as their friends
 
-### 3. Profiles (07/23/2020, 3 days)
+### 3. Profiles (07/25/2020, 5 days)
   + Users have public profiles displaying some personal information, friends, and their bulletin board
   + Bulletin board displays posts made on the user's profile
 
