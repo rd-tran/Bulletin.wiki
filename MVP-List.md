@@ -22,7 +22,7 @@ Bulletin is a Facebook clone that allows users to create posts that can be viewe
   + Users have public profiles displaying some personal information, friends, and their bulletin board
   + Bulletin board displays posts made on the user's profile
 
-### 5. Friending (07/25/2020, 2 days)
+### 5. Friending (07/27/2020, 2 days)
   + Users can be friends
   + Users can send and receive friend requests
   + Users can accept or deny received friend requests
